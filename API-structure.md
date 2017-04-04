@@ -12,7 +12,6 @@ TYPE:GET /apis/users?username=USERNAME
 returns details of user having username : USERNAME
 
 ```
-
 TYPE:GET /apis/checkUser?[username|email]=PARAMETER
 ```
 returns details of user having username/email : PARAMETER
@@ -45,3 +44,7 @@ returns user if created or returns existing user if exists and has flag to ident
 
 for a social login as gmail it requires the token that would be set the the email in case of email login
 for social login password is not set
+
+```
+/apis/userSocialAuth
+```
