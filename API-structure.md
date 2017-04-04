@@ -49,3 +49,4 @@ for social login password is not set
 /apis/userSocialAuth
 ```
 similar to createUser it creates a social user if not existing else returns the user
+userId is a **MUST** for this
