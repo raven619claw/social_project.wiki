@@ -123,7 +123,7 @@ TYPE:GET /apis/user/logout
 ```
 logs out the current user
 
-##USER INTERACTIONS RELATED
+## USER INTERACTIONS RELATED
 
 ```
 TYPE:POST /apis/sendFriendRequest
