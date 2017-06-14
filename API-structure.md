@@ -1,5 +1,5 @@
 # API structure as of now
-
+## USER RELATED
 ```
 TYPE:GET /apis/users
 ```
@@ -51,50 +51,7 @@ for social login password is not set
 similar to createUser it creates a social user if not existing else returns the user
 userId is a **MUST** for this
 
-```
-TYPE:POST /apis/sendFriendRequest
-
-body{
-  'userFrom':USERNAME,
-  'userTo':USERNAME2
-}
-```
-
-sends friend request between given users
-
-```
-TYPE:POST /apis/unFriend
-
-body{
-  'userFrom':USERNAME,
-  'userTo':USERNAME2
-}
-```
-
-unfriends given users
-
-
-```
-TYPE:POST /apis/acceptFriendRequest
-
-body{
-  'userFrom':USERNAME,
-  'userTo':USERNAME2
-}
-```
-
-accepts friend request if exists between given users
-
-```
-TYPE:POST /apis/cancelRequest
-
-body{
-  'userFrom':USERNAME,
-  'userTo':USERNAME2
-}
-```
-
-cancels friend request if exists between given users
+## USER ACTION RELATED
 ```
 TYPE:POST /apis/createPost
 
@@ -160,15 +117,59 @@ body{
 ```
 gets all user suggestions (friends of friends) for the given USER_ID
 
+
+```
+TYPE:GET /apis/user/logout
+```
+logs out the current user
+##USER INTERACTIONS RELATED
+
+```
+TYPE:POST /apis/sendFriendRequest
+
+body{
+  'userFrom':USERNAME,
+  'userTo':USERNAME2
+}
+```
+sends friend request between given users
+
+```
+TYPE:POST /apis/unFriend
+
+body{
+  'userFrom':USERNAME,
+  'userTo':USERNAME2
+}
+```
+
+unfriends given users
+
+```
+TYPE:POST /apis/acceptFriendRequest
+
+body{
+  'userFrom':USERNAME,
+  'userTo':USERNAME2
+}
+```
+
+accepts friend request if exists between given users
+
+```
+TYPE:POST /apis/cancelRequest
+
+body{
+  'userFrom':USERNAME,
+  'userTo':USERNAME2
+}
+```
+cancels friend request if exists between given users
+
+## OTHERS/GENERIC
 ```
 TYPE:POST MULTIPART /apis/uploadBlob
 
 create new formData obj and append the files to that and post
 ```
 returns array of files that were uploaded to AWS with their path
-
-
-```
-TYPE:GET /apis/user/logout
-```
-logs out the current user
