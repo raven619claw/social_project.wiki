@@ -161,6 +161,14 @@ body{
 gets all user suggestions (friends of friends) for the given USER_ID
 
 ```
+TYPE:POST MULTIPART /apis/uploadBlob
+
+create new formData obj and append the files to that and post
+```
+returns array of files that were uploaded to AWS with their path
+
+
+```
 TYPE:GET /apis/user/logout
 ```
 logs out the current user
