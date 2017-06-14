@@ -122,6 +122,7 @@ gets all user suggestions (friends of friends) for the given USER_ID
 TYPE:GET /apis/user/logout
 ```
 logs out the current user
+
 ##USER INTERACTIONS RELATED
 
 ```
